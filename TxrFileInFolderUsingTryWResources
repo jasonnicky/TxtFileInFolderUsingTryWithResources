@@ -1,0 +1,17 @@
+package javafileexample;
+import java.io.*;
+
+public class JavaFileExample 
+{
+    public static void main(String[] args)  throws Exception
+    {
+        // TODO code application logic here
+            try (FileOutputStream fos = new FileOutputStream("C:/Users/jason/MyJava2025/Test1.txt")) 
+            {
+                String str = "Learn Java Programming";
+                   
+                byte b[] = str.getBytes();                 
+                fos.write(b);
+            }        
+    }   
+}
